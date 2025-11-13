@@ -11,7 +11,15 @@ class PageInfos extends StatelessWidget {
         body: Center(
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
-            children: [Text("bienvenue sur la page Infos !")],
+            children: [
+              Text("bienvenue sur la page Infos !"),
+              ElevatedButton(
+                onPressed: () {
+                  Navigator.pop(context);
+                },
+                child: Text("page precedente"),
+              ),
+            ],
           ),
         ),
       ),
