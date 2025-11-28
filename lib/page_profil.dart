@@ -23,6 +23,7 @@ class PageProfil extends StatelessWidget {
               },
               child: Text("Page précédente"),
             ),
+            
           ],
         ),
       ),
